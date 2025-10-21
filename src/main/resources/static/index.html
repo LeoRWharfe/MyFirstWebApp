@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home — My Basic Homepage</title>
+    <style>
+        :root{--accent:#2563eb;--bg:#f8fafc;--card:#ffffff;--muted:#6b7280}
+        *{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;background:var(--bg);color:#0f172a;line-height:1.5}
+        header{background:linear-gradient(90deg,rgba(37,99,235,0.08),transparent);padding:18px 24px;display:flex;align-items:center;justify-content:space-between}
+        .brand{display:flex;gap:12px;align-items:center}
+        .logo{width:40px;height:40px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+        nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-weight:600}
+        .container{max-width:1000px;margin:36px auto;padding:0 20px}
+        .hero{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:center}
+        .card{background:var(--card);padding:20px;border-radius:10px;box-shadow:0 4px 14px rgba(2,6,23,0.06)}
+        h1{margin:0 0 8px;font-size:28px}
+        p.lead{margin:0;color:var(--muted)}
+        .cta{display:inline-block;margin-top:16px;padding:10px 14px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+        .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+        footer{margin-top:48px;padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+        @media(max-width:780px){.hero{grid-template-columns:1fr}.logo{width:36px;height:36px}}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <div class="logo">MG</div>
+            <div>
+                <div style="font-weight:700">MySite</div>
+                <div style="font-size:12px;color:var(--muted)">Simple starter homepage</div>
+            </div>
+        </div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="card">
+                <h1>Welcome to your new homepage</h1>
+                <p class="lead">A minimal, responsive starting template you can customize. Replace this text and add your own content, images, and links.</p>
+                <a class="cta" href="#about">Get started</a>
+
+                <div class="features" id="features">
+                    <div class="card" style="margin-top:16px">
+                        <strong>Responsive</strong>
+                        <div style="color:var(--muted);margin-top:6px">Looks good on phones, tablets, and desktops.</div>
+                    </div>
+                    <div class="card" style="margin-top:16px">
+                        <strong>Lightweight</strong>
+                        <div style="color:var(--muted);margin-top:6px">Plain HTML + CSS for fast load times and easy editing.</div>
+                    </div>
+                    <div class="card" style="margin-top:16px">
+                        <strong>Easy to extend</strong>
+                        <div style="color:var(--muted);margin-top:6px">Add sections, components, or integrate frameworks as needed.</div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="card">
+                <h3 style="margin-top:0">Quick info</h3>
+                <p style="color:var(--muted);margin:6px 0">Path: /static/index.html</p>
+                <p style="margin:6px 0"><strong>Status:</strong> Ready to edit</p>
+                <p style="margin:6px 0"><a href="#contact">Contact</a> • <a href="#about">About</a></p>
+            </aside>
+        </section>
+
+        <section id="about" style="margin-top:28px" class="card">
+            <h2 style="margin-top:0">About this page</h2>
+            <p style="color:var(--muted)">This template is intended as a simple starting point. Edit the HTML, add images, and connect to your backend or hosting as needed.</p>
+        </section>
+
+        <footer id="contact">
+            © <span id="year"></span> MySite — Built with a minimal template.
+        </footer>
+    </main>
+
+    <script>
+        // small nicety: set year automatically
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

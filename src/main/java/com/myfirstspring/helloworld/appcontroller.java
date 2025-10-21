@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class appcontroller {
     @GetMapping("/hello")
     public String sayHello() {
-        return "hello!!";
+        return "yeahhh";
     }
     
 }
